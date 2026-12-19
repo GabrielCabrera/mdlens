@@ -1,0 +1,41 @@
+{
+  "name": "mdlens",
+  "version": "0.1.0",
+  "description": "Minimalist on-demand Markdown and Mermaid viewer for Chrome (Manifest V3). Zero host permissions.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/GabrielCabrera/mdlens#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GabrielCabrera/mdlens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GabrielCabrera/mdlens/issues"
+  },
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --dev --watch",
+    "icons": "node scripts/gen-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --experimental-strip-types --test tests/unit/*.test.ts",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "test": "pnpm run typecheck && pnpm run build && pnpm run test:unit && pnpm run test:e2e",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.1.1",
+    "mermaid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
