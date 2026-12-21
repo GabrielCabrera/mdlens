@@ -1,5 +1,8 @@
 # mdlens
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/djalhplkdhdcbpadocbokeapcpjfgnia?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mdlens/djalhplkdhdcbpadocbokeapcpjfgnia)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Minimalist, on-demand Markdown and Mermaid viewer for Chrome (Manifest V3). **Zero host permissions, zero telemetry, zero remote requests.**
 
 ## Features
@@ -12,7 +15,15 @@ Minimalist, on-demand Markdown and Mermaid viewer for Chrome (Manifest V3). **Ze
 - **Zero network calls by default:** External `http(s)://` images are converted into clickable links instead of being fetched automatically, preventing tracking pixels and matching `raw.githubusercontent.com`'s strict CSP. Relative local images remain supported.
 - **Works on sandboxed raw hosts:** Tested against `raw.githubusercontent.com` headers (`default-src 'none'; style-src 'unsafe-inline'; sandbox`), with Light DOM clipboard fallback and programmatic `#anchor` scrolling inside Shadow DOM.
 
-## Install (Unpacked)
+## Install
+
+### Chrome Web Store (Recommended)
+
+Install directly from the **[Chrome Web Store](https://chromewebstore.google.com/detail/mdlens/djalhplkdhdcbpadocbokeapcpjfgnia)** for automatic updates.
+
+*(Optional, for local `file://` files)* Open `chrome://extensions`, click **Details** on `mdlens`, and enable **Allow access to file URLs**.
+
+### From Source (Unpacked)
 
 1. Build from source (requires Node 22 and pnpm 10; see `mise.toml`):
    ```bash
